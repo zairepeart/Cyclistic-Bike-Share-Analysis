@@ -49,10 +49,10 @@ The primary business objective is to develop data-driven marketing recommendatio
 
 ## Data Visualizations
 
-Two interactive dashboards were developed using Tableau Public:
+Two interactive dashboards were developed using Tableau Public to communicate key findings and support data-driven business recommendations.
 
-- Rider Behavior Analysis
-- Station Location Analysis
+- [Rider Behavior Analysis](https://public.tableau.com/views/CYCLISTICBIKESHAREANALYSIS_17948827637100/RiderBehaviorAnalysis)
+- [Station Location Analysis](https://public.tableau.com/views/CYCLISTICBIKESHAREANALYSIS_17948827637100/StationLocationAnalysis)
 
 ## Business Recommendations
 
